@@ -1,0 +1,33 @@
+body{
+background:pink;
+text-align:center;
+font-family:sans-serif;
+margin-top:100px;
+}
+
+.photo{
+width:220px;
+border-radius:50%;
+border:5px solid white;
+margin:20px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+margin:10px;
+cursor:pointer;
+}
+
+#yes{
+background:#ff4d6d;
+color:white;
+}
+
+#no{
+background:grey;
+color:white;
+position:absolute;
+}
